@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">droid5</string>
+
+    <string name="home_screen_title">Главный экран</string>
+    <string name="home_screen_description">Добро пожаловать! Нажмите кнопку ниже, чтобы перейти на экран с деталями.</string>
+    <string name="go_to_details">Перейти к деталям</string>
+
+    <string name="details_screen_title">Экран деталей</string>
+    <string name="details_content_title">Подробная информация</string>
+    <string name="details_content_description">Это экран с детальной информацией. Здесь можно отображать различные данные, полученные с предыдущего экрана или из других источников.</string>
+    <string name="additional_info">Дополнительная информация: это пример реализации навигации между экранами в Jetpack Compose.</string>
+    <string name="back_to_home">Вернуться на главный экран</string>
+    <string name="back">Назад</string>
+</resources>
